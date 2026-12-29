@@ -1,9 +1,9 @@
 # Hi there, I'm Vincenzo! 👋
 
 ### 👨‍💻 Software Engineer
-**M.Sc. Student in Computer Science** @ Unisa | **Full Stack & GenAI Enthusiast**
+**M.Sc. Student in Computer Science** @ Unisa |
 
-I'm an M.Sc. student in Computer Science at the University of Salerno and a former **Amazon intern**, where I worked on Ring devices.
+I'm an M.Sc. student in Computer Science at the University of Salerno and a former **Amazon SDE Intern**, where I worked on Ring devices.
 
 - 🎓 M.Sc. Computer Science @ UniSa
 - 💼 Ex-Amazon intern 
